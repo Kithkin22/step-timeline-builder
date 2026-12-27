@@ -1,0 +1,26 @@
+# Development and test artifacts
+.DS_Store
+tmp/
+temp/
+.tmp/
+.temp/
+test-output/
+test-exports/
+screenshots/
+
+# Generated image, document, and archive exports
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.pdf
+*.zip
+
+# Generated HTML exports; keep the application file tracked
+*.html
+!index.html
+
+# Generated backup files from local testing
+*.step.json
+*-backup.json
