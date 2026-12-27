@@ -1,6 +1,6 @@
 # STEP Timeline Builder
 
-A free, interactive historical timeline builder developed for LMC’s STEP program. Version 1.5.2.
+A free, interactive historical timeline builder developed for LMC’s STEP program. Version 1.5.3.
 
 The app runs entirely in the browser. It does not require an account, a server, or a network connection after the page has loaded.
 
@@ -14,7 +14,7 @@ The app runs entirely in the browser. It does not require an account, a server, 
 6. Add **Periods** when a span of history needs a label and description.
 7. If an event falls outside the current date range, use **Show all events**. Vertical and Table always list every event.
 8. Use **Display** to switch light/dark appearance and BC/AD or BCE/CE labels.
-9. Export a PNG, PDF, or interactive HTML file for submission. Choose **Overview + event details** when titles, dates, descriptions, images, and sources need to be included.
+9. Export a PNG, PDF, or interactive HTML file for submission. Choose **Overview + event details** when titles, dates, descriptions, images, and sources need to be included. Detailed timeline pages stay in chronological order and split only when needed for readability, with events distributed evenly across those pages.
 
 On the timeline, drag to pan, scroll to move horizontally, and use Ctrl/⌘ plus scroll to zoom. With the timeline focused, arrow keys pan, `+`/`−` zoom, `Home` fits the range, and Up/Down move between events.
 
