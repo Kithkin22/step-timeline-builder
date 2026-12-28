@@ -1,6 +1,6 @@
 # STEP Timeline Builder
 
-A free, interactive historical timeline builder developed for LMC’s STEP program. Version 1.5.4.
+A free, interactive historical timeline builder developed for LMC’s STEP program. Version 1.5.5.
 
 The app runs entirely in the browser. It does not require an account, a server, or a network connection after the page has loaded.
 
@@ -12,8 +12,8 @@ The app runs entirely in the browser. It does not require an account, a server, 
 4. Use **Bulk add** to paste a list, one event per line: `date | title | description | source`.
 5. Review the work in **Timeline**, **Vertical**, or **Table**.
 6. Add **Periods** when a span of history needs a label and description.
-7. If an event falls outside the current date range, use **Show all events**. Vertical and Table always list every event.
-8. Use **Display** to switch light/dark appearance and BC/AD or BCE/CE labels.
+7. If an event falls outside the current date range, use **Show all events** or **Fit to Events**. Vertical and Table always list every event. New timelines fit the date range to the events and periods automatically. Existing saved ranges are kept until you change them.
+8. Use **Display** to switch light/dark appearance and BC/AD or BCE/CE labels. New timelines show card descriptions by default. Table view shows descriptions and sources unless you hide the additional columns. Existing display choices are preserved.
 9. Export a PNG, PDF, or interactive HTML file for submission. Choose **Overview + event details** when titles, dates, descriptions, images, and sources need to be included. The timeline scales automatically for a typical 15–25 event assignment. Detailed exports stay on one readable timeline page when that is feasible, and otherwise split in chronological order with events distributed evenly.
 
 On the timeline, drag to pan, scroll to move horizontally, and use Ctrl/⌘ plus scroll to zoom. With the timeline focused, arrow keys pan, `+`/`−` zoom, `Home` fits the range, and Up/Down move between events.
@@ -25,7 +25,8 @@ Projects are saved only in this browser’s local storage, under the current sit
 - Work does not sync to another computer, browser, or phone.
 - Clearing site data, using a private window, or opening the file from a different location can hide or erase saved projects.
 - Images are stored inside the project. Large images can fill the browser’s storage quota.
-- If storage is full, the status bar asks you to download a backup. New edits may not be saved until space is available.
+- If storage is full, the latest edits stay on screen, the app marks them as unsaved, and a warning asks you to download a backup. Do not reload or close the page until that backup is saved.
+- A failed save is never reported as successful. Use **Download emergency backup** if the warning appears.
 
 Local storage is convenient for drafting. It is not a reliable long-term archive.
 
