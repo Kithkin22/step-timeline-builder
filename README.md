@@ -1,6 +1,6 @@
 # STEP Timeline Builder
 
-A free, interactive historical timeline builder developed for LMC’s STEP program. Version 1.5.7.
+A free, interactive historical timeline builder developed for LMC’s STEP program. Version 1.5.8.
 
 The app runs entirely in the browser. It does not require an account, a server, or a network connection after the page has loaded.
 
